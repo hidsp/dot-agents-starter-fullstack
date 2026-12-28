@@ -1,0 +1,11 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+!.env.example
+.agents/.backup/
+.verify/
+coverage/
+*.log
+.DS_Store

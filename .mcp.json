@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dot-agents": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "node_modules/dot-agents-mcp/dist/cli.js"
+      ]
+    }
+  }
+}

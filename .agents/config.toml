@@ -1,0 +1,20 @@
+version = 1
+
+[project]
+name = "fullstack"
+targets = ["claude", "codex", "cursor", "windsurf", "cline", "copilot"]
+
+[rules]
+files = ["00-architecture.md", "10-typescript-strict.md"]
+
+[skills]
+enabled = true
+
+[sync]
+header = true
+backup = true
+
+[mcp.servers.dot-agents]
+targets = ["claude", "cursor"]
+command = "node"
+args = ["node_modules/dot-agents-mcp/dist/cli.js"]

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "CLAUDE.md": {
+      "hash": "fb42bcdda0f0c086553b0bc970aafee96bd8d9baebdd737d89c53ac4bd223045",
+      "target": "claude",
+      "scope": "project"
+    },
+    ".mcp.json": {
+      "hash": "8ebdd11e93d4afdb69b9b5b0b4538e0b522c27ca2f8e3db26c373eef66c67523",
+      "target": "claude",
+      "scope": "project"
+    },
+    ".claude/commands/create-api-route.md": {
+      "hash": "0e6dc41a83249a6721f8cb27f6212daefbd1081a5f8a3f6c27359f21aff3ebb6",
+      "target": "claude",
+      "scope": "project"
+    },
+    "AGENTS.md": {
+      "hash": "fb42bcdda0f0c086553b0bc970aafee96bd8d9baebdd737d89c53ac4bd223045",
+      "target": "codex",
+      "scope": "project"
+    },
+    ".cursor/rules/dot-agents.mdc": {
+      "hash": "a2883da2bed652109c739d78b07c4897926bf82154e9c411b5ae3259d7f3b06c",
+      "target": "cursor",
+      "scope": "project"
+    },
+    ".cursor/mcp.json": {
+      "hash": "415bdeed3c516eb3da00337d0fa45b21437f393d10d46e0faa9481f8558d1666",
+      "target": "cursor",
+      "scope": "project"
+    },
+    ".windsurfrules": {
+      "hash": "fb42bcdda0f0c086553b0bc970aafee96bd8d9baebdd737d89c53ac4bd223045",
+      "target": "windsurf",
+      "scope": "project"
+    },
+    ".clinerules": {
+      "hash": "fb42bcdda0f0c086553b0bc970aafee96bd8d9baebdd737d89c53ac4bd223045",
+      "target": "cline",
+      "scope": "project"
+    },
+    ".github/copilot-instructions.md": {
+      "hash": "fb42bcdda0f0c086553b0bc970aafee96bd8d9baebdd737d89c53ac4bd223045",
+      "target": "copilot",
+      "scope": "project"
+    }
+  },
+  "codex": {
+    "managedServers": []
+  }
+}
