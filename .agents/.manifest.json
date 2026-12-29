@@ -45,6 +45,66 @@
       "hash": "fb42bcdda0f0c086553b0bc970aafee96bd8d9baebdd737d89c53ac4bd223045",
       "target": "copilot",
       "scope": "project"
+    },
+    ".agent/rules/dot-agents.md": {
+      "hash": "fb42bcdda0f0c086553b0bc970aafee96bd8d9baebdd737d89c53ac4bd223045",
+      "target": "antigravity",
+      "scope": "project"
+    },
+    ".agent/workflows/create-api-route.md": {
+      "hash": "0e6dc41a83249a6721f8cb27f6212daefbd1081a5f8a3f6c27359f21aff3ebb6",
+      "target": "antigravity",
+      "scope": "project"
+    },
+    ".agent/mcp_config.json": {
+      "hash": "415bdeed3c516eb3da00337d0fa45b21437f393d10d46e0faa9481f8558d1666",
+      "target": "antigravity",
+      "scope": "project"
+    },
+    "CONVENTIONS.md": {
+      "hash": "fb42bcdda0f0c086553b0bc970aafee96bd8d9baebdd737d89c53ac4bd223045",
+      "target": "aider",
+      "scope": "project"
+    },
+    ".aider.conf.yml": {
+      "hash": "37673ba21c04b8b4924b0af643ca095ed00d84f1ada7c64f97eb9c45cda2d50e",
+      "target": "aider",
+      "scope": "project"
+    },
+    ".roo/rules/dot-agents.md": {
+      "hash": "fb42bcdda0f0c086553b0bc970aafee96bd8d9baebdd737d89c53ac4bd223045",
+      "target": "roo",
+      "scope": "project"
+    },
+    ".roo/commands/create-api-route.md": {
+      "hash": "0e6dc41a83249a6721f8cb27f6212daefbd1081a5f8a3f6c27359f21aff3ebb6",
+      "target": "roo",
+      "scope": "project"
+    },
+    ".roo/mcp.json": {
+      "hash": "e758a54d542de21aae0cbf3a28801a81ebd5b56a802a14cecd6c350daeb01af7",
+      "target": "roo",
+      "scope": "project"
+    },
+    ".continue/rules/dot-agents.md": {
+      "hash": "fb42bcdda0f0c086553b0bc970aafee96bd8d9baebdd737d89c53ac4bd223045",
+      "target": "continue",
+      "scope": "project"
+    },
+    ".continue/mcpServers/dot-agents.yaml": {
+      "hash": "bf48105d372654df101ca1a4d08b61f9d21f1a935ccd177131d608cce646ef39",
+      "target": "continue",
+      "scope": "project"
+    },
+    ".rules": {
+      "hash": "fb42bcdda0f0c086553b0bc970aafee96bd8d9baebdd737d89c53ac4bd223045",
+      "target": "zed",
+      "scope": "project"
+    },
+    ".amazonq/rules/dot-agents.md": {
+      "hash": "fb42bcdda0f0c086553b0bc970aafee96bd8d9baebdd737d89c53ac4bd223045",
+      "target": "amazonq",
+      "scope": "project"
     }
   },
   "codex": {

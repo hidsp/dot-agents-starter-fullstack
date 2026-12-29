@@ -1,5 +1,5 @@
-# MCP distribution
+# Verified package archives
 
-The npm registry returned 404 for dot-agents-mcp during assembly. This directory contains the MIT-licensed build of [v0.1.0](https://github.com/hidsp/dot-agents-mcp/tree/e444decfe72e05a468392b204b8f9d8df63e8407). The upstream lock referenced an unavailable CLI version, so the build used a fresh dependency resolution with dot-agents-cli 1.1.0, followed by `npm run build` and `npm pack`. No source changes were made.
+Run `npm ci` to install the [CLI 1.3.0 and companion archives](https://github.com/hidsp/dot-agents/releases/tag/v1.3.0). The lockfile pins their download URLs and SHA-512 digests. Both projects use the MIT license.
 
-The manifest requests ^0.1.0. The npm lock pins the archive with its SHA-512 integrity value. Keep both files together and use npm ci. Once npm serves the release, refresh the lock against the registry, verify its resolved URL, run the checks and remove the fallback.
+The companion archive contains [dot-agents-mcp 0.1.0 built against the 1.3.0 SDK](https://github.com/hidsp/dot-agents-mcp/tree/fa2a24d). It includes the 12-agent path checks and profile-aware tools. The original 0.1.0 npm distribution predates this integration. Keep the lockfile when installing the project.

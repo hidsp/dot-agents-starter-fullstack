@@ -5,12 +5,12 @@ export default async function Page({
 }: {
 	searchParams: Promise<{ title?: string | string[] }>;
 }) {
-	const { title = "A field guide to cafés" } = await searchParams;
+	const { title = "A field guide to caf\u00e9s" } = await searchParams;
 	const result = makeSlug(Array.isArray(title) ? title : [title]);
 	return (
 		<main>
 			<header>
-				<span>✳</span> Slug Studio
+				<span>&#10035;</span> Slug Studio
 			</header>
 			<h1>From title to URL.</h1>
 			<p>Make a lowercase, hyphenated path from a public title.</p>
@@ -24,7 +24,7 @@ export default async function Page({
 						maxLength={120}
 						defaultValue={Array.isArray(title) ? title[0] : title}
 					/>
-					<button type="submit">Generate →</button>
+					<button type="submit">Generate &#8594;</button>
 				</div>
 			</form>
 			<section>
@@ -33,7 +33,7 @@ export default async function Page({
 					<>
 						<output>/{result.slug}</output>
 						<a href={`/api/slug?title=${encodeURIComponent(String(title))}`}>
-							View API response ↗
+							View API response &#8599;
 						</a>
 					</>
 				) : (

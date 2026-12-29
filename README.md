@@ -1,12 +1,17 @@
 # Full-stack TypeScript starter
 
-[![Built with dot-agents](https://img.shields.io/badge/built_with-dot--agents-176552)](https://github.com/hidsp/dot-agents)
+[![CLI on npm](https://img.shields.io/npm/v/dot-agents-cli?label=CLI)](https://www.npmjs.com/package/dot-agents-cli)
+[![MCP on npm](https://img.shields.io/npm/v/dot-agents-mcp?label=MCP)](https://www.npmjs.com/package/dot-agents-mcp)
+[![CI](https://img.shields.io/github/actions/workflow/status/hidsp/dot-agents-starter-fullstack/agents-ci.yml?branch=main&label=CI)](https://github.com/hidsp/dot-agents-starter-fullstack/actions/workflows/agents-ci.yml)
+[![License MIT](https://img.shields.io/badge/license-MIT-2864b0)](LICENSE)
+[![CLI in HOL Registry](https://img.shields.io/badge/HOL_Registry-CLI-1a7f64)](https://hol.org/registry/plugins)
+[![MCP on Glama](https://img.shields.io/badge/Glama-MCP-6750a4)](https://glama.ai/mcp/servers/@hidsp/dot-agents-mcp)
 
-Start a Next.js App Router project with one set of instructions for Claude Code, Cursor, Codex CLI, Windsurf, Cline and GitHub Copilot. The example turns a title into a URL slug through both a server-rendered form and a JSON endpoint.
+Start a Next.js App Router project with shared rules for 12 coding agents. The example turns a title into a URL slug through both a server-rendered form and a JSON endpoint.
 
 ## Use this template
 
-1. Select **Use this template → Create a new repository** on GitHub. Clone your new repository and open its root.
+1. Select **Use this template / Create a new repository** on GitHub. Clone your new repository and open its root.
 2. Use Node.js 24 and npm. Run the following commands.
 
 ```sh
@@ -23,10 +28,38 @@ Run `npm run build` and then `npm start` for production. Rename the package and 
 
 Give one agent the contract and tests in `lib/` and `tests/`. Give a second the UI in `app/page.tsx` and a third the route in `app/api/slug/route.ts`. Agree on the error shape before starting. The page and handler share the same transformation, so the page needs no internal HTTP call.
 
-Edit rules in `.agents/rules/` and list new files in the manifest. Edit skills in `.agents/skills/`. Claude Code exposes `/create-api-route` after sync. Run `npm run agents:sync`, review the Git changes and commit the source and generated outputs together. Use `npm run agents:diff` to detect drift and `npm run agents:doctor` to check configuration. PRs run both along with lint, strict type checking, tests and a production build.
+Edit rules in `.agents/rules/` and list new files in the manifest. Edit skills in `.agents/skills/`. Sync generates `create-api-route` for Claude Code, Google Antigravity and Roo Code. Run `npm run agents:sync`, review the Git changes and commit the source and generated outputs together. Use `npm run agents:diff` to detect drift and `npm run agents:doctor` to check configuration. PRs run both along with lint, strict type checking, tests and a production build.
 
 ## Agent access
 
-Claude Code and Cursor launch the [bundled MCP server](vendor/README.md) from the project root after npm ci. Review the generated client configs before trusting them. Ask the agent to edit the Markdown with its file tools, preview with `agents_sync` and `dryRun: true`, apply the reviewed sync and verify with `agents_doctor`. MCP can write configs. Append `--read-only` to the server args in the source TOML and resync to restrict it. Codex receives AGENTS.md. MCP targets are scoped to avoid changing home settings.
+Claude Code, Cursor, Google Antigravity, Roo Code and Continue can launch the [pinned MCP server](vendor/README.md) from the project root after npm ci. Review the generated client configs before trusting them. Ask the agent to edit the Markdown with its file tools, preview with `agents_sync` and `dryRun: true`, apply the reviewed sync and verify with `agents_doctor`. MCP can write configs. Append `--read-only` to the server args in the source TOML and resync to restrict it. Codex receives AGENTS.md. MCP targets are scoped to avoid changing home settings.
+
+## dot-agents Ecosystem
+
+| Project | Role |
+| --- | --- |
+| [dot-agents](https://github.com/hidsp/dot-agents) | CLI and TypeScript SDK for rules, skills, profiles and MCP configuration |
+| [dot-agents-mcp](https://github.com/hidsp/dot-agents-mcp) | Companion MCP server for inspection, previews and repairs over stdio |
+| [dot-agents-starter-fullstack](https://github.com/hidsp/dot-agents-starter-fullstack) | Next.js and TypeScript starter with project rules and CI checks |
+| [dot-agents-pack-security](https://github.com/hidsp/dot-agents-pack-security) | Installable security rules, audit skill and disabled scanner template |
+
+**CLI 1.3.0** supports 12 agents. The companion server is **dot-agents-mcp 0.1.0**.
+
+| Agent | Target | Rule file |
+| --- | --- | --- |
+| Claude Code | `claude` | `CLAUDE.md` |
+| OpenAI Codex CLI | `codex` | `AGENTS.md` |
+| Cursor | `cursor` | `.cursor/rules/dot-agents.mdc` |
+| Windsurf | `windsurf` | `.windsurfrules` |
+| Cline | `cline` | `.clinerules` |
+| GitHub Copilot | `copilot` | `.github/copilot-instructions.md` |
+| Google Antigravity | `antigravity` | `.agent/rules/dot-agents.md` |
+| Aider | `aider` | `CONVENTIONS.md` |
+| Roo Code | `roo` | `.roo/rules/dot-agents.md` |
+| Continue | `continue` | `.continue/rules/dot-agents.md` |
+| Zed AI | `zed` | `.rules` |
+| Amazon Q Developer | `amazonq` | `.amazonq/rules/dot-agents.md` |
+
+[CLI commands](https://github.com/hidsp/dot-agents#cli-reference) include `init`, `sync`, `status`, `diff`, `doctor --fix`, `install <source>`, `update`, `profile list`, `profile create <name>`, `add mcp <name> --command <cmd>` and `completion <shell>`. Use `--profile <name>` with `sync`, `status`, `diff` or `doctor`. The last three also support `--json`.
 
 MIT licensed. See [dot-agents](https://github.com/hidsp/dot-agents) for CLI and remote pack documentation.
