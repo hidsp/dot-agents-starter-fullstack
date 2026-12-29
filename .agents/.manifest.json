@@ -92,7 +92,7 @@
       "scope": "project"
     },
     ".continue/mcpServers/dot-agents.yaml": {
-      "hash": "bf48105d372654df101ca1a4d08b61f9d21f1a935ccd177131d608cce646ef39",
+      "hash": "2a9f7af78fce322ce7619e180c2b03235e1351269e4ce7ced508efed4b2b39b1",
       "target": "continue",
       "scope": "project"
     },
@@ -104,6 +104,11 @@
     ".amazonq/rules/dot-agents.md": {
       "hash": "fb42bcdda0f0c086553b0bc970aafee96bd8d9baebdd737d89c53ac4bd223045",
       "target": "amazonq",
+      "scope": "project"
+    },
+    ".cursor/rules/skill-create-api-route.mdc": {
+      "hash": "7ffcd9615daf3b6018c95046311456a98dd6c7ea5677a1334b5208ab6868f9d9",
+      "target": "cursor",
       "scope": "project"
     }
   },

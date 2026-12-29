@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.1] - 2026-12-29
+
+- Update pinned release archives to CLI 1.4.0 and MCP 0.2.0, with verified SHA-512 digests.
+- Verify against the 1.4.0 Action and document Cursor skill generation.
+
 ## Unreleased - CLI 1.3.0 compatibility
 
 - Generate project rules for all 12 agents, skills for three agents and project MCP settings for five. Keep Codex home settings out of the starter workflow.
