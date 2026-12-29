@@ -1,6 +1,6 @@
 {
   "name": "dot-agents-starter-fullstack",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -25,8 +25,8 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "dot-agents-cli": "^1.4.0",
-    "dot-agents-mcp": "^0.2.0",
+    "dot-agents-cli": "^1.4.2",
+    "dot-agents-mcp": "^0.2.2",
     "@biomejs/biome": "^2.6.12",
     "@types/node": "^22",
     "typescript": "^5.9.3",

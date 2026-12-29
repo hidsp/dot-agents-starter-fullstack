@@ -43,7 +43,7 @@ Claude Code, Cursor, Google Antigravity, Roo Code and Continue can launch the [p
 | [dot-agents-starter-fullstack](https://github.com/hidsp/dot-agents-starter-fullstack) | Next.js and TypeScript starter with project rules and CI checks |
 | [dot-agents-pack-security](https://github.com/hidsp/dot-agents-pack-security) | Installable security rules, audit skill and disabled scanner template |
 
-**CLI 1.4.0** supports 12 agents. The companion server is **dot-agents-mcp 0.2.0**.
+**CLI 1.4.2** supports 12 agents. The companion server is **dot-agents-mcp 0.2.2**.
 
 | Agent | Target | Rule file |
 | --- | --- | --- |
