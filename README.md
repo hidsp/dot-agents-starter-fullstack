@@ -1,13 +1,14 @@
 # Full-stack TypeScript starter
 
 [![CLI on npm](https://img.shields.io/npm/v/dot-agents-cli?label=CLI)](https://www.npmjs.com/package/dot-agents-cli)
-[![MCP on npm](https://img.shields.io/npm/v/dot-agents-mcp?label=MCP)](https://www.npmjs.com/package/dot-agents-mcp)
 [![CI](https://img.shields.io/github/actions/workflow/status/hidsp/dot-agents-starter-fullstack/agents-ci.yml?branch=main&label=CI)](https://github.com/hidsp/dot-agents-starter-fullstack/actions/workflows/agents-ci.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-2864b0)](LICENSE)
-[![CLI in HOL Registry](https://img.shields.io/badge/HOL_Registry-CLI-1a7f64)](https://hol.org/registry/plugins)
-[![MCP on Glama](https://img.shields.io/badge/Glama-MCP-6750a4)](https://glama.ai/mcp/servers/@hidsp/dot-agents-mcp)
 
-Start a Next.js App Router project with shared rules for 12 coding agents. The example turns a title into a URL slug through both a server-rendered form and a JSON endpoint.
+Build on a working Next.js App Router project with shared instructions for [12 coding agents](#dot-agents-ecosystem). The form and JSON API share a TypeScript function to turn a title into a URL slug.
+
+![GET /api/slug?title=Hello%20World returns HTTP 200 and a slug of hello-world.](assets/demo.gif)
+
+Follow the request from [the route](app/api/slug/route.ts) to [the function](lib/slug.ts), then use the [API route skill](.agents/skills/create-api-route.md) to add your own endpoint. CI checks the app and flags stale agent files.
 
 ## Use this template
 
@@ -35,6 +36,10 @@ Edit rules in `.agents/rules/` and list new files in the manifest. Edit skills i
 Claude Code, Cursor, Google Antigravity, Roo Code and Continue can launch the [pinned MCP server](vendor/README.md) from the project root after npm ci. Review the generated client configs before trusting them. Ask the agent to edit the Markdown with its file tools, preview with `agents_sync` and `dryRun: true`, apply the reviewed sync and verify with `agents_doctor`. MCP can write configs. Append `--read-only` to the server args in the source TOML and resync to restrict it. Codex receives AGENTS.md. MCP targets are scoped to avoid changing home settings.
 
 ## dot-agents Ecosystem
+
+[![MCP on npm](https://img.shields.io/npm/v/dot-agents-mcp?label=MCP)](https://www.npmjs.com/package/dot-agents-mcp)
+[![CLI in HOL Registry](https://img.shields.io/badge/HOL_Registry-CLI-1a7f64)](https://hol.org/registry/plugins)
+[![MCP on Glama](https://img.shields.io/badge/Glama-MCP-6750a4)](https://glama.ai/mcp/servers/@hidsp/dot-agents-mcp)
 
 | Project | Role |
 | --- | --- |

@@ -1,6 +1,7 @@
 {
   "name": "dot-agents-starter-fullstack",
   "version": "0.1.2",
+  "description": "Next.js and TypeScript starter with shared rules for 12 coding agents, a skill for adding API routes and CI checks for config drift.",
   "private": true,
   "license": "MIT",
   "type": "module",
