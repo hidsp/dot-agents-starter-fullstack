@@ -6,7 +6,29 @@
 
 Build on a working Next.js App Router project with shared instructions for [12 coding agents](#dot-agents-ecosystem). The form and JSON API share a TypeScript function to turn a title into a URL slug.
 
-![GET /api/slug?title=Hello%20World returns HTTP 200 and a slug of hello-world.](assets/demo.gif)
+![Clone the starter, install dependencies, check agent configs and request a slug from the running Next.js server.](assets/terminal.gif)
+
+<details>
+<summary>Run the starter and try the API · Copy commands</summary>
+
+Use Node.js 24 and a signed-in [GitHub CLI](https://cli.github.com/). Start in a directory with no existing `app` folder.
+
+```sh
+gh repo clone hidsp/dot-agents-starter-fullstack app
+cd app && npm ci
+npm run agents:diff
+npm run dev -- --hostname 127.0.0.1
+```
+
+In a second terminal, run the request once Next.js is ready.
+
+```sh
+curl "localhost:3000/api/slug?title=Hello%20World"
+```
+
+The endpoint returns `{"slug":"hello-world"}`. Stop the server with Ctrl+C in the first terminal.
+
+</details>
 
 Follow the request from [the route](app/api/slug/route.ts) to [the function](lib/slug.ts), then use the [API route skill](.agents/skills/create-api-route.md) to add your own endpoint. CI checks the app and flags stale agent files.
 
