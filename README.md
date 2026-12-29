@@ -28,7 +28,7 @@ Run `npm run build` and then `npm start` for production. Rename the package and 
 
 Give one agent the contract and tests in `lib/` and `tests/`. Give a second the UI in `app/page.tsx` and a third the route in `app/api/slug/route.ts`. Agree on the error shape before starting. The page and handler share the same transformation, so the page needs no internal HTTP call.
 
-Edit rules in `.agents/rules/` and list new files in the manifest. Edit skills in `.agents/skills/`. Sync generates `create-api-route` for Claude Code, Google Antigravity and Roo Code. Run `npm run agents:sync`, review the Git changes and commit the source and generated outputs together. Use `npm run agents:diff` to detect drift and `npm run agents:doctor` to check configuration. PRs run both along with lint, strict type checking, tests and a production build.
+Edit rules in `.agents/rules/` and list new files in the manifest. Edit skills in `.agents/skills/`. Sync generates `create-api-route` for Claude Code, Cursor, Google Antigravity and Roo Code. Run `npm run agents:sync`, review the Git changes and commit the source and generated outputs together. Use `npm run agents:diff` to detect drift and `npm run agents:doctor` to check configuration. PRs run both along with lint, strict type checking, tests and a production build.
 
 ## Agent access
 
@@ -43,7 +43,7 @@ Claude Code, Cursor, Google Antigravity, Roo Code and Continue can launch the [p
 | [dot-agents-starter-fullstack](https://github.com/hidsp/dot-agents-starter-fullstack) | Next.js and TypeScript starter with project rules and CI checks |
 | [dot-agents-pack-security](https://github.com/hidsp/dot-agents-pack-security) | Installable security rules, audit skill and disabled scanner template |
 
-**CLI 1.3.0** supports 12 agents. The companion server is **dot-agents-mcp 0.1.0**.
+**CLI 1.4.0** supports 12 agents. The companion server is **dot-agents-mcp 0.2.0**.
 
 | Agent | Target | Rule file |
 | --- | --- | --- |
